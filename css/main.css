@@ -431,16 +431,21 @@ button {
 }
 
 .hero__indicators {
+    --hero-indicator-top: 524px;
+    --hero-indicator-left: max(40px, calc(50% - 740px));
+
     position: absolute;
     z-index: 2;
-    top: 524px;
-    right: auto;
-    bottom: auto;
-    left: max(40px, calc(50% - 740px));
+    top: var(--hero-indicator-top) !important;
+    right: auto !important;
+    bottom: auto !important;
+    left: var(--hero-indicator-left) !important;
     display: flex;
-    width: 74px;
+    width: 74px !important;
+    height: 11px;
     align-items: center;
     gap: 6px;
+    text-align: left;
 }
 
 .hero__indicator-item {
@@ -540,13 +545,22 @@ button {
     transform-origin: top center;
 }
 
-.graphic__marquee {
+.graphic__track {
     position: absolute;
     top: 180px;
     left: 59px;
     display: flex;
-    width: 1941px;
+    width: 3882.756px;
     height: 212px;
+    align-items: center;
+    animation: graphic-marquee-flow 24s linear infinite;
+}
+
+.graphic__marquee {
+    display: flex;
+    width: 1941.378px;
+    height: 212px;
+    flex: 0 0 1941.378px;
     align-items: center;
     gap: 17px;
 }
@@ -726,6 +740,20 @@ button {
     font-size: 37.166px;
     font-weight: var(--font-weight-extrabold);
     letter-spacing: -0.05em;
+}
+
+.graphic:hover .graphic__track {
+    animation-play-state: paused;
+}
+
+@keyframes graphic-marquee-flow {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-1941.378px);
+    }
 }
 
 .con1,
@@ -1434,6 +1462,7 @@ button {
 }
 
 @media (prefers-reduced-motion: reduce) {
+    .graphic__track,
     .marquee__track {
         animation: none;
     }
@@ -1754,7 +1783,7 @@ button {
     }
 
     .hero__indicators {
-        left: 12%;
+        --hero-indicator-left: 12%;
     }
 
     .hero__heading {
@@ -1919,8 +1948,8 @@ button {
     }
 
     .hero__indicators {
-        top: 430px;
-        left: 32px;
+        --hero-indicator-top: 430px;
+        --hero-indicator-left: 32px;
     }
 
     .hero__arrow {
