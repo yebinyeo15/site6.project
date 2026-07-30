@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Katch</title>
+        <link rel="icon" href="images/brand-logo-main.svg" type="image/svg+xml" />
+        <link rel="stylesheet" href="css/swiper-bundle.min.css" />
+        <link rel="stylesheet" href="css/reset.css" />
+        <link rel="stylesheet" href="css/main.css" />
+    </head>
+    <body>
+        <p id="skipNav"><a href="#content">본문 바로가기</a></p>
+        <div id="wrap">
+            <header id="header" class="header">
+                <div class="inner">
+                    <div class="header__left">
+                        <button
+                            class="header__menu-trigger"
+                            type="button"
+                            aria-label="전체 메뉴 열기"
+                            aria-expanded="false"
+                        >
+                            <img class="header__menu-icon" src="images/header-menu.svg" alt="" />
+                            <span>Menu</span>
+                        </button>
+
+                        <a class="header__brand" href="#" aria-label="Katch 홈">
+                            <img
+                                class="header__brand-symbol"
+                                src="images/brand-logo-main.svg"
+                                alt=""
+                            />
+                            <img
+                                class="header__brand-wordmark"
+                                src="images/brand-logo-wordmark.svg"
+                                alt="Katch"
+                            />
+                        </a>
+                    </div>
+
+                    <nav class="header__actions" aria-label="사용자 메뉴">
+                        <ul class="header__action-list">
+                            <li><a href="#">로그인</a></li>
+                            <li><a href="#">회원가입</a></li>
+                            <li><a href="#">예약확인</a></li>
+                            <li>
+                                <button
+                                    class="header__language"
+                                    type="button"
+                                    aria-label="언어 선택"
+                                >
+                                    <img src="images/header-language.svg" alt="" />
+                                </button>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </header>
+            <nav class="category" aria-label="카테고리">
+                <div class="category__inner">
+                    <ul class="category__list">
+                        <li class="category__item" data-category="domestic">
+                            <a class="category__link" href="#">
+                                <span class="category__icon">
+                                    <img
+                                        src="images/category-korea-default.svg"
+                                        data-default-src="images/category-korea-default.svg"
+                                        data-active-src="images/category-korea-active.svg"
+                                        alt=""
+                                    />
+                                </span>
+                                <span class="category__label">국내여행</span>
+                            </a>
+                        </li>
+                        <li class="category__item" data-category="overseas">
+                            <a class="category__link" href="#">
+                                <span class="category__icon">
+                                    <img
+                                        src="images/category-airplane-default.svg"
+                                        data-default-src="images/category-airplane-default.svg"
+                                        data-active-src="images/category-airplane-active.svg"
+                                        alt=""
+                                    />
+                                </span>
+                                <span class="category__label">해외여행</span>
+                            </a>
+                        </li>
+                        <li class="category__item" data-category="event">
+                            <a class="category__link" href="#">
+                                <span class="category__icon">
+                                    <img
+                                        src="images/category-event-default.svg"
+                                        data-default-src="images/category-event-default.svg"
+                                        data-active-src="images/category-event-active.svg"
+                                        alt=""
+                                    />
+                                </span>
+                                <span class="category__label">자전거행사</span>
+                            </a>
+                        </li>
+                        <li class="category__item" data-category="community">
+                            <a class="category__link" href="#">
+                                <span class="category__icon">
+                                    <img
+                                        src="images/category-community-default.svg"
+                                        data-default-src="images/category-community-default.svg"
+                                        data-active-src="images/category-community-active.svg"
+                                        alt=""
+                                    />
+                                </span>
+                                <span class="category__label">커뮤니티</span>
+                            </a>
+                        </li>
+                        <li class="category__item" data-category="strider">
+                            <a
+                                class="category__link category__link--active"
+                                href="#"
+                                aria-current="page"
+                            >
+                                <span class="category__icon">
+                                    <img
+                                        src="images/category-strider-active.svg"
+                                        data-default-src="images/category-strider-default.svg"
+                                        data-active-src="images/category-strider-active.svg"
+                                        alt=""
+                                    />
+                                </span>
+                                <span class="category__label">스트라이더</span>
+                            </a>
+                        </li>
+                        <li class="category__item" data-category="store">
+                            <a class="category__link" href="#">
+                                <span class="category__icon">
+                                    <img
+                                        src="images/category-store-default.svg"
+                                        data-default-src="images/category-store-default.svg"
+                                        data-active-src="images/category-store-active.svg"
+                                        alt=""
+                                    />
+                                </span>
+                                <span class="category__label">스토어</span>
+                            </a>
+                        </li>
+                        <li class="category__item" data-category="faq">
+                            <a class="category__link" href="#">
+                                <span class="category__icon">
+                                    <img
+                                        src="images/category-faq-default.svg"
+                                        data-default-src="images/category-faq-default.svg"
+                                        data-active-src="images/category-faq-active.svg"
+                                        alt=""
+                                    />
+                                </span>
+                                <span class="category__label">자주 묻는 질문</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+            <header id="hero" class="hero swiper">
+                <div class="swiper-wrapper">
+                    <div class="hero__slide swiper-slide">
+                        <img
+                            class="hero__background"
+                            src="images/hero-main.png"
+                            alt="산악 자전거를 타며 하이파이브하는 두 사람"
+                        />
+                        <div class="hero__content">
+                            <div class="hero__text">
+                                <p class="hero__eyebrow">
+                                    Representative Bicycle Content Specializing Company
+                                </p>
+                                <div class="hero__heading-group">
+                                    <h1 class="hero__heading">
+                                        Make People Happy,<br />Keep The Earth Healthy
+                                    </h1>
+                                    <p class="hero__description">
+                                        케이벨로는 사람을 행복하게 지구를 건강하게 만드는 자전거
+                                        컨텐츠 전문기업 입니다.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero__slide swiper-slide">
+                        <img
+                            class="hero__background"
+                            src="images/hero-2.png"
+                            alt="산악 도로를 여행하는 자전거 라이더"
+                        />
+                        <div class="hero__content">
+                            <div class="hero__text">
+                                <p class="hero__eyebrow">Discover New Adventures On Every Ride</p>
+                                <div class="hero__heading-group">
+                                    <h2 class="hero__heading">
+                                        Every Ride Creates<br />A New Story To Remember
+                                    </h2>
+                                    <p class="hero__description">
+                                        상의 라이딩부터 특별한 모험까지, 매 순간 새로운 이야기를
+                                        만들어갑니다.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero__slide swiper-slide">
+                        <img
+                            class="hero__background"
+                            src="images/hero-3.png"
+                            alt="호숫가 산악 도로를 함께 달리는 두 자전거 라이더"
+                        />
+                        <div class="hero__content">
+                            <div class="hero__text">
+                                <p class="hero__eyebrow">
+                                    Building A Better Cycling Community Together
+                                </p>
+                                <div class="hero__heading-group">
+                                    <h2 class="hero__heading">
+                                        Ride Together,<br />Share Every Great Moment
+                                    </h2>
+                                    <p class="hero__description">
+                                        더 많은 사람들과 함께 라이딩의 즐거움을 나누고 건강한 자전거
+                                        문화를 만들어갑니다.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero__slide swiper-slide">
+                        <img
+                            class="hero__background"
+                            src="images/hero1-2.png"
+                            alt="산악 지형 위를 도약하는 자전거 라이더"
+                        />
+                        <div class="hero__content">
+                            <div class="hero__text">
+                                <p class="hero__eyebrow">
+                                    Creating A More Sustainable Future Through Cycling
+                                </p>
+                                <div class="hero__heading-group">
+                                    <h2 class="hero__heading">
+                                        Ride For Today,<br />Protect Tomorrow Together
+                                    </h2>
+                                    <p class="hero__description">
+                                        자전거를 통해 더 건강한 삶과 지속 가능한 미래를 함께
+                                        만들어갑니다.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button
+                    class="hero__arrow hero__arrow--prev"
+                    type="button"
+                    aria-label="이전 슬라이드"
+                >
+                    <img src="images/hero-arrow-prev.svg" alt="" />
+                </button>
+                <button
+                    class="hero__arrow hero__arrow--next"
+                    type="button"
+                    aria-label="다음 슬라이드"
+                >
+                    <img src="images/hero-arrow-next.svg" alt="" />
+                </button>
+                <ul class="hero__indicators swiper-pagination" aria-label="Hero 슬라이드 선택"></ul>
+            </header>
+            <button class="hero__top-button" type="button" aria-label="페이지 맨 위로 이동">
+                <img src="images/top-arrow.svg" alt="" />
+                <span>Top</span>
+            </button>
+            <main id="content" class="main">
+                <section class="graphic" aria-label="Bicycle Travel">
+                    <div class="graphic__canvas">
+                        <div class="graphic__marquee">
+                            <img
+                                class="graphic__word graphic__word--left"
+                                src="images/graphic-word-left.svg"
+                                alt=""
+                            />
+                            <img
+                                class="graphic__spark graphic__spark--left"
+                                src="images/graphic-icon-left.svg"
+                                alt=""
+                            />
+                            <div class="graphic__bicycle">
+                                <img src="images/graphic-bicycle.jpg" alt="어린이용 자전거" />
+                            </div>
+                            <img
+                                class="graphic__spark graphic__spark--right"
+                                src="images/graphic-icon-right.svg"
+                                alt=""
+                            />
+                            <img
+                                class="graphic__word graphic__word--right"
+                                src="images/graphic-word-right.svg"
+                                alt=""
+                            />
+                        </div>
+
+                        <img
+                            class="graphic__decoration graphic__decoration--star"
+                            src="images/graphic-star.svg"
+                            alt=""
+                        />
+                        <img
+                            class="graphic__decoration graphic__decoration--wave"
+                            src="images/graphic-wave.svg"
+                            alt=""
+                        />
+
+                        <span class="graphic__badge graphic__badge--blue">Welecome!</span>
+                        <span class="graphic__badge graphic__badge--red">Bicycle</span>
+
+                        <div class="graphic__eyes" aria-hidden="true">
+                            <span class="graphic__eye graphic__eye--right">
+                                <img
+                                    class="graphic__eye-outline"
+                                    src="images/graphic-eye-right.svg"
+                                    alt=""
+                                />
+                                <img
+                                    class="graphic__eye-fill"
+                                    src="images/graphic-eye-fill-right.svg"
+                                    alt=""
+                                />
+                                <img
+                                    class="graphic__eye-dot"
+                                    src="images/graphic-eye-dot-right.svg"
+                                    alt=""
+                                />
+                            </span>
+                            <span class="graphic__eye graphic__eye--left">
+                                <img
+                                    class="graphic__eye-outline"
+                                    src="images/graphic-eye-left.svg"
+                                    alt=""
+                                />
+                                <img
+                                    class="graphic__eye-fill"
+                                    src="images/graphic-eye-fill-left.svg"
+                                    alt=""
+                                />
+                                <img
+                                    class="graphic__eye-dot"
+                                    src="images/graphic-eye-dot-left.svg"
+                                    alt=""
+                                />
+                            </span>
+                        </div>
+
+                        <div class="graphic__badge graphic__badge--green">
+                            <img src="images/graphic-green-badge.svg" alt="" />
+                            <span>Happy</span>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="con con1">
+                    <div class="inner">
+                        <div class="travel__header">
+                            <h2 class="travel__title">여행</h2>
+                            <p class="travel__description">
+                                자연을 존중하고 사람과 문화를 존중하는 여행,<br />
+                                케이벨로와 함께 여러분만의 방식으로 세상을 발견해 보세요.
+                            </p>
+                        </div>
+
+                        <div class="travel__list-header">
+                            <h3>국내/해외여행</h3>
+                            <a class="travel__view-more" href="#">
+                                <img src="images/con1-view-more.svg" alt="" />
+                                <span>View More</span>
+                            </a>
+                        </div>
+
+                        <ul class="travel__card-list">
+                            <li class="travel-card">
+                                <article>
+                                    <div class="travel-card__image-wrap">
+                                        <img
+                                            class="travel-card__image"
+                                            src="images/con1-card-hongkong.png"
+                                            alt="홍콩 야경과 대관람차"
+                                        />
+                                        <span
+                                            class="travel-card__badge travel-card__badge--overseas"
+                                            >해외</span
+                                        >
+                                    </div>
+                                    <div class="travel-card__content">
+                                        <div class="travel-card__title-wrap">
+                                            <h4 class="travel-card__title">2026 홍콩 사이클로톤</h4>
+                                            <p class="travel-card__date">2026.10.11 ~ 2026.10.13</p>
+                                        </div>
+                                        <p class="travel-card__price">
+                                            <strong>1,850,000</strong><span>원</span>
+                                        </p>
+                                    </div>
+                                </article>
+                            </li>
+                            <li class="travel-card">
+                                <article>
+                                    <div class="travel-card__image-wrap">
+                                        <img
+                                            class="travel-card__image"
+                                            src="images/con1-card-famtour.jpg"
+                                            alt="산악 자전거 여행을 즐기는 사람들"
+                                        />
+                                        <span
+                                            class="travel-card__badge travel-card__badge--domestic"
+                                            >국내</span
+                                        >
+                                    </div>
+                                    <div class="travel-card__content">
+                                        <div class="travel-card__title-wrap">
+                                            <h4 class="travel-card__title">
+                                                2026 테마관광 박람회 자전거 팸투어
+                                            </h4>
+                                            <p class="travel-card__date">2026.06.05 ~ 2026.06.07</p>
+                                        </div>
+                                        <p class="travel-card__price"><strong>가격미정</strong></p>
+                                    </div>
+                                </article>
+                            </li>
+                            <li class="travel-card">
+                                <article>
+                                    <div class="travel-card__image-wrap">
+                                        <img
+                                            class="travel-card__image"
+                                            src="images/con1-card-strider.jpg"
+                                            alt="야자수가 있는 바닷가 리조트"
+                                        />
+                                        <span
+                                            class="travel-card__badge travel-card__badge--domestic"
+                                            >국내</span
+                                        >
+                                    </div>
+                                    <div class="travel-card__content">
+                                        <div class="travel-card__title-wrap">
+                                            <h4 class="travel-card__title">
+                                                2026 양양 쏠비치 스트라이더컵
+                                            </h4>
+                                            <p class="travel-card__date">2026.05.04 ~ 2026.05.05</p>
+                                        </div>
+                                        <p class="travel-card__price">
+                                            <strong>50,000</strong><span>원</span>
+                                        </p>
+                                    </div>
+                                </article>
+                            </li>
+                            <li class="travel-card">
+                                <article>
+                                    <div class="travel-card__image-wrap">
+                                        <img
+                                            class="travel-card__image"
+                                            src="images/con1-card-family.jpg"
+                                            alt="자전거 도로에 세워진 자전거"
+                                        />
+                                        <span
+                                            class="travel-card__badge travel-card__badge--domestic"
+                                            >국내</span
+                                        >
+                                    </div>
+                                    <div class="travel-card__content">
+                                        <div class="travel-card__title-wrap">
+                                            <h4 class="travel-card__title">
+                                                광나루 자전거 교실 주말가족교육
+                                            </h4>
+                                            <p class="travel-card__date">2026.04.20 ~ 2026.04.25</p>
+                                        </div>
+                                        <p class="travel-card__price"><strong>무료</strong></p>
+                                    </div>
+                                </article>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="con con2">
+                    <div class="inner">
+                        <div class="event__header">
+                            <h2 class="event__title">자전거행사</h2>
+                            <p class="event__description">
+                                전국 각지에서 열리는 다양한 라이딩 이벤트와 국토종주,<br />
+                                테마별 라이딩 등 모든 수준의 라이더를 위한 행사를 준비하고 있습니다.
+                            </p>
+                        </div>
+
+                        <div class="event__list-header">
+                            <h3>전국 자전거 행사</h3>
+                            <a class="travel__view-more" href="#">
+                                <img src="images/con1-view-more.svg" alt="" />
+                                <span>View More</span>
+                            </a>
+                        </div>
+
+                        <ul class="travel__card-list event__card-list">
+                            <li class="travel-card">
+                                <article>
+                                    <div class="travel-card__image-wrap">
+                                        <img
+                                            class="travel-card__image"
+                                            src="images/con2-card-innobiz.jpg"
+                                            alt="산악 코스에서 점프하는 자전거 선수"
+                                        />
+                                        <span class="travel-card__badge travel-card__badge--gangwon"
+                                            >강원</span
+                                        >
+                                    </div>
+                                    <div class="travel-card__content">
+                                        <div class="travel-card__title-wrap">
+                                            <h4 class="travel-card__title">
+                                                2026 이노비즈 자전거 행사 및 야유회
+                                            </h4>
+                                            <p class="travel-card__date">2026.10.11 ~ 2026.10.13</p>
+                                        </div>
+                                        <p class="travel-card__price">
+                                            <strong>170,000</strong><span>원</span>
+                                        </p>
+                                    </div>
+                                </article>
+                            </li>
+                            <li class="travel-card">
+                                <article>
+                                    <div class="travel-card__image-wrap">
+                                        <img
+                                            class="travel-card__image"
+                                            src="images/con2-card-patriot.jpg"
+                                            alt="도로를 달리는 자전거 선수들"
+                                        />
+                                        <span
+                                            class="travel-card__badge travel-card__badge--gyeongnam"
+                                            >경남</span
+                                        >
+                                    </div>
+                                    <div class="travel-card__content">
+                                        <div class="travel-card__title-wrap">
+                                            <h4 class="travel-card__title">
+                                                2026 문체부 호국보훈 행사
+                                            </h4>
+                                            <p class="travel-card__date">2026.06.05 ~ 2026.06.07</p>
+                                        </div>
+                                        <p class="travel-card__price"><strong>무료</strong></p>
+                                    </div>
+                                </article>
+                            </li>
+                            <li class="travel-card">
+                                <article>
+                                    <div class="travel-card__image-wrap">
+                                        <img
+                                            class="travel-card__image"
+                                            src="images/con2-card-fair.jpg"
+                                            alt="자전거 박람회 참가자 단체 사진"
+                                        />
+                                        <span class="travel-card__badge travel-card__badge--seoul"
+                                            >서울</span
+                                        >
+                                    </div>
+                                    <div class="travel-card__content">
+                                        <div class="travel-card__title-wrap">
+                                            <h4 class="travel-card__title">2026 테마관광 박람회</h4>
+                                            <p class="travel-card__date">2026.05.04 ~ 2026.05.05</p>
+                                        </div>
+                                        <p class="travel-card__price">
+                                            <strong>50,000</strong><span>원</span>
+                                        </p>
+                                    </div>
+                                </article>
+                            </li>
+                            <li class="travel-card">
+                                <article>
+                                    <div class="travel-card__image-wrap">
+                                        <img
+                                            class="travel-card__image"
+                                            src="images/con2-card-chungcheong.jpg"
+                                            alt="가을 숲길에서 자전거를 타는 사람들"
+                                        />
+                                        <span
+                                            class="travel-card__badge travel-card__badge--chungcheong"
+                                            >충청</span
+                                        >
+                                    </div>
+                                    <div class="travel-card__content">
+                                        <div class="travel-card__title-wrap">
+                                            <h4 class="travel-card__title">
+                                                2026 문체부 호국보훈 행사
+                                            </h4>
+                                            <p class="travel-card__date">2026.04.20 ~ 2026.04.22</p>
+                                        </div>
+                                        <p class="travel-card__price"><strong>무료</strong></p>
+                                    </div>
+                                </article>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="con con3" aria-label="케이벨로 브랜드 소개">
+                    <div class="brand-banner__media" aria-hidden="true">
+                        <img src="images/con3-banner.png" alt="" />
+                        <span class="brand-banner__overlay"></span>
+                    </div>
+                    <div class="inner">
+                        <div class="brand-banner__copy">
+                            <h2 class="brand-banner__title">
+                                <span><strong>자전거 여행의 꿈을 실현</strong>하는 곳.</span>
+                                <span><strong>모험을 더욱 특별하게</strong> 만들어 드리는 곳.</span>
+                            </h2>
+                            <p class="brand-banner__description">이 곳은 케이벨로입니다.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="con con4">
+                    <div class="inner">
+                        <div class="reviews__header">
+                            <div class="reviews__text">
+                                <h2 class="reviews__title">라이더들의<br />이용후기</h2>
+                                <p class="reviews__description">
+                                    케이벨로와 함께한 자전거 여행의 감동을<br />직접 확인해보세요.
+                                </p>
+                            </div>
+                            <a class="reviews__view-more" href="#">
+                                <img src="images/con4-view-more.svg" alt="" />
+                                <span>View More</span>
+                            </a>
+                        </div>
+
+                        <div class="reviews__gallery">
+                            <div class="reviews__columns">
+                                <ul class="reviews__column reviews__column--left">
+                                    <li class="review-card review-card--blue review-card--featured">
+                                        <article>
+                                            <div class="review-card__image-wrap">
+                                                <img
+                                                    src="images/con4-review-1.png"
+                                                    alt="자전거를 타며 웃는 여성 라이더"
+                                                />
+                                                <span class="review-card__overlay"></span>
+                                                <a class="review-card__image-link" href="#"
+                                                    >View More</a
+                                                >
+                                            </div>
+                                            <div class="review-card__content">
+                                                <p class="review-card__body">
+                                                    케이벨로의 홍콩 라이딩 투어를 다녀왔습니다. 너무
+                                                    만족스러운 프로그램과 즐거운 여행을...
+                                                </p>
+                                                <p class="review-card__name">이*원</p>
+                                            </div>
+                                        </article>
+                                    </li>
+                                    <li class="review-card review-card--blue">
+                                        <article>
+                                            <img
+                                                class="review-card__image"
+                                                src="images/con4-review-2.png"
+                                                alt="호숫가 벤치와 자전거"
+                                            />
+                                            <div class="review-card__content">
+                                                <p class="review-card__body">
+                                                    케이벨로의 홍콩 라이딩 투어를 다녀왔습니다. 너무
+                                                    만족스러운 프로그램과 즐거운 여행을...
+                                                </p>
+                                                <p class="review-card__name">이*오</p>
+                                            </div>
+                                        </article>
+                                    </li>
+                                    <li class="review-card review-card--blue">
+                                        <article>
+                                            <img
+                                                class="review-card__image"
+                                                src="images/con4-review-3.jpg"
+                                                alt="자전거 여행 풍경"
+                                            />
+                                            <div class="review-card__content">
+                                                <p class="review-card__body">
+                                                    케이벨로의 홍콩 라이딩 투어를 다녀왔습니다. 너무
+                                                    만족스러운 프로그램과 즐거운 여행을...
+                                                </p>
+                                                <p class="review-card__name">변*현</p>
+                                            </div>
+                                        </article>
+                                    </li>
+                                    <li class="review-card review-card--blue">
+                                        <article>
+                                            <img
+                                                class="review-card__image"
+                                                src="images/con4-review-4.jpg"
+                                                alt="자전거 행사 참가자"
+                                            />
+                                            <div class="review-card__content">
+                                                <p class="review-card__body">
+                                                    외국인 친구들과 함께 라이딩 하는것도 즐겁네요~
+                                                    영어실력도 늘은듯 ~
+                                                </p>
+                                                <p class="review-card__name">정*현</p>
+                                            </div>
+                                        </article>
+                                    </li>
+                                </ul>
+
+                                <ul class="reviews__column reviews__column--right">
+                                    <li class="review-card review-card--white">
+                                        <article>
+                                            <img
+                                                class="review-card__image"
+                                                src="images/con4-review-5.jpg"
+                                                alt="함께 산악 자전거를 타는 라이더들"
+                                            />
+                                            <div class="review-card__content">
+                                                <p class="review-card__body">
+                                                    케이벨로의 홍콩 라이딩 투어를 다녀왔습니다. 너무
+                                                    만족스러운 프로그램과 즐거운 여행을...
+                                                </p>
+                                                <p class="review-card__name">여*빈</p>
+                                            </div>
+                                        </article>
+                                    </li>
+                                    <li class="review-card review-card--white">
+                                        <article>
+                                            <img
+                                                class="review-card__image"
+                                                src="images/con4-review-6.png"
+                                                alt="야자수와 오두막이 있는 해변"
+                                            />
+                                            <div class="review-card__content">
+                                                <p class="review-card__body">
+                                                    케이벨로의 홍콩 라이딩 투어를 다녀왔습니다. 너무
+                                                    만족스러운 프로그램과 즐거운 여행을...
+                                                </p>
+                                                <p class="review-card__name">김*아</p>
+                                            </div>
+                                        </article>
+                                    </li>
+                                    <li class="review-card review-card--blue">
+                                        <article>
+                                            <img
+                                                class="review-card__image"
+                                                src="images/con4-review-7.jpg"
+                                                alt="자전거 여행 중인 라이더"
+                                            />
+                                            <div class="review-card__content">
+                                                <p class="review-card__body">
+                                                    케이벨로의 홍콩 라이딩 투어를 다녀왔습니다. 너무
+                                                    만족스러운 프로그램과 즐거운 여행을...
+                                                </p>
+                                                <p class="review-card__name">유*석</p>
+                                            </div>
+                                        </article>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <img
+                            class="reviews__cursor"
+                            src="images/con4-cursor.svg"
+                            alt=""
+                            aria-hidden="true"
+                        />
+                    </div>
+                </div>
+
+                <div class="con con5" aria-label="Bicycle Travel">
+                    <div class="inner">
+                        <div class="marquee__viewport">
+                            <div class="marquee__moving">
+                                <div class="marquee__track" aria-hidden="true">
+                                    <p class="marquee__text">Bicycle Travel</p>
+                                    <p class="marquee__text">Bicycle Travel</p>
+                                </div>
+
+                                <img
+                                    class="marquee__graphic marquee__graphic--wave"
+                                    src="images/con5-wave.svg"
+                                    alt=""
+                                />
+
+                                <div class="marquee__badge">
+                                    <img src="images/con5-badge.svg" alt="" />
+                                    <span>Happy</span>
+                                </div>
+
+                                <img
+                                    class="marquee__graphic marquee__graphic--spring"
+                                    src="images/con5-spring.svg"
+                                    alt=""
+                                />
+                                <img
+                                    class="marquee__graphic marquee__graphic--sun"
+                                    src="images/con5-sun.svg"
+                                    alt=""
+                                />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+            <footer id="footer" class="footer">
+                <img
+                    class="footer__background"
+                    src="images/footer-background.svg"
+                    alt=""
+                    aria-hidden="true"
+                />
+
+                <div class="footer__inner">
+                    <nav class="footer__menu" aria-label="푸터 메뉴">
+                        <ul>
+                            <li><a href="#">회사소개</a></li>
+                            <li><a href="#">이용약관</a></li>
+                            <li><a href="#">이메일무단수집거부</a></li>
+                            <li><a href="#">개인정보처리방침</a></li>
+                        </ul>
+                    </nav>
+
+                    <img class="footer__divider" src="images/footer-divider.svg" alt="" />
+
+                    <div class="footer__content">
+                        <section class="footer__contact">
+                            <div class="footer__contact-info">
+                                <h2>고객센터</h2>
+                                <a class="footer__phone" href="tel:0220041015">02-2004-1015</a>
+                            </div>
+                            <div class="footer__contact-buttons">
+                                <a href="#">자주 묻는 질문</a>
+                                <a href="#">Q&amp;A</a>
+                            </div>
+                        </section>
+
+                        <img
+                            class="footer__content-divider"
+                            src="images/footer-content-divider.svg"
+                            alt=""
+                        />
+
+                        <section class="footer__notice">
+                            <div class="footer__notice-main">
+                                <div class="footer__notice-heading">
+                                    <h2>공지사항</h2>
+                                    <a href="#">More +</a>
+                                </div>
+                                <ul class="footer__notice-list">
+                                    <li>
+                                        <a href="#">스트라이더 참가 결제 진행방법</a>
+                                        <time datetime="2026-08-15">2026.08.15</time>
+                                    </li>
+                                    <li>
+                                        <a href="#">케이벨로 회원가입 및 이용절차 안내</a>
+                                        <time datetime="2026-08-15">2026.08.15</time>
+                                    </li>
+                                    <li>
+                                        <a href="#">케이벨로 신규 홈페이지 시범 서비스 운영</a>
+                                        <time datetime="2026-08-15">2026.08.15</time>
+                                    </li>
+                                </ul>
+                            </div>
+                            <p class="footer__copyright">
+                                Copyright (주)엠비씨아카데미. All Rights Reserved
+                            </p>
+                        </section>
+
+                        <img
+                            class="footer__content-divider"
+                            src="images/footer-content-divider.svg"
+                            alt=""
+                        />
+
+                        <section class="footer__company">
+                            <div class="footer__company-primary">
+                                <div class="footer__company-name">
+                                    <h2>(주)예빈예빈주식회사</h2>
+                                    <img src="images/footer-menu-divider.svg" alt="" />
+                                    <p>대표이사 : 여예빈</p>
+                                </div>
+                                <address>
+                                    서울특별시 동작구 상도로 107 예빙예빙빌딩 9층(본사),<br />지하1층(교육센터)
+                                </address>
+                            </div>
+                            <div class="footer__company-secondary">
+                                <p>사업자등록번호 : 1234-567-8897</p>
+                                <div class="footer__company-contact">
+                                    <a href="mailto:yeye@naver.com">E-mail : yeye@naver.com</a>
+                                    <img src="images/footer-inline-divider.svg" alt="" />
+                                    <p>FAX: 02-2004-1015</p>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </footer>
+        </div>
+        <script src="js/swiper-bundle.min.js"></script>
+        <script src="js/main.js"></script>
+    </body>
+</html>
